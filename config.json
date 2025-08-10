@@ -1,0 +1,12 @@
+{
+    "poll_interval_sec": 15,
+    "max_emails_per_poll_per_account": 20,
+    "code_patterns": [
+      "\\b\\d{6}\\b",
+      "(?:code|CODE|Code)[:：]\\s*([0-9]{4,8})",
+      "(?:验证码)[:：]\\s*([0-9]{4,8})",
+      "One-Time Password[:：]?\\s*([0-9]{4,8})"
+    ],
+    "subject_keywords": [],
+    "sender_keywords": []
+  }
