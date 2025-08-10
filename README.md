@@ -4,6 +4,9 @@
 
 GitHub: [konbluesky/CodeInbox](https://github.com/konbluesky/CodeInbox)
 
+## 环境要求
+- Python 3.10+
+
 ## 功能特性
 - 账号管理
   - 启动时选择 `accounts.csv`；工具栏支持“切换账号文件…”。
